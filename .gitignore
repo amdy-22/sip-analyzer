@@ -1,0 +1,27 @@
+# ===== Alias reels (IP d'equipements) : rester en local =====
+/aliases.json
+
+# ===== Captures et resultats des utilisateurs : on garde les dossiers vides =====
+/data/uploads/*
+!/data/uploads/.gitkeep
+/data/results/*
+!/data/results/.gitkeep
+
+# ===== Python =====
+__pycache__/
+*.pyc
+
+# ===== Secrets, sauvegardes, journaux =====
+.env
+*.local.php
+*.bak
+*.old
+*.zip
+*.log
+
+# ===== Editeurs et systeme =====
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
